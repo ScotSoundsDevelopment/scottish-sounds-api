@@ -41,12 +41,18 @@ export const getExerciseById = (req: Request, res: Response) => {
     res.json(toPublicExercise(exercise));
 };
 
-// Placeholders
-
+// Placeholder
 export const checkAnswer = (req: Request, res: Response) => {
     res.status(501).json({ error: "Not implemented yet" });
 };
 
 export const getAnswer = (req: Request, res: Response) => {
-    res.status(501).json({ error: "Not implemented yet" });
+    const exercise = exercises.find((exercise) => exercise.id === req.params.exerciseId);
+
+    if (!exercise) {
+        res.status(404).json({ error: "Exercise not found" });
+        return;
+    }
+
+    res.json({ answers: exercise.transcriptionSolution });
 };
