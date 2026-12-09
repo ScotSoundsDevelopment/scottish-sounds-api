@@ -41,7 +41,7 @@ build/Release
 node_modules/
 dist/
 jspm_packages/
-
+data/
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 

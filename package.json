@@ -21,6 +21,8 @@
   },
   "homepage": "https://github.com/ScotSoundsDevelopment/scottish-sounds-api#readme",
   "dependencies": {
+    "@azure/cosmos": "^4.9.3",
+    "@azure/storage-blob": "^12.32.0",
     "cors": "^2.8.6",
     "express": "^5.3.0"
   },
