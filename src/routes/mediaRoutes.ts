@@ -1,8 +1,9 @@
 import { Router } from "express";
-import { uploadMedia } from "../controllers/mediaController.js"
+import { createCosmosItemAndSendSasUrl, confirmBlobUploadAndUpdateCosmosItem } from "../controllers/mediaController.js"
 
 const router = Router();
 
-router.post('/upload', uploadMedia)
+router.post('/upload', createCosmosItemAndSendSasUrl)
+router.post('/upload/:id/confirm', confirmBlobUploadAndUpdateCosmosItem)
 
 export default router;
